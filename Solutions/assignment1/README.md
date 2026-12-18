@@ -30,7 +30,7 @@ class OurModel:
 ```
 - **Multi-Layer DL:** Forward pass needs to store cache (intermediate values when computing forward) for the backward propagation
 - **Feature Extraction:** Image → Feature → Model → Output. DL model takes these features as inputs rather than raw images
-- **Optimizers:** SGD with Momentum, RMSProp, Adam, e.t.c.
+- **Optimizers:** SGD with Momentum, RMSProp, Adam, etc.
 
 ## Numpy Functions
 - ``np.flatnonzero()``: Return all indices of non-zero elements after flattening the input
